@@ -3,6 +3,7 @@ import { query, getGamesTableName } from "@/lib/db";
 import type { Game } from "@/lib/types";
 import { CommunityGameCard } from "./CommunityGameCard";
 import { CreateGameButton } from "./CreateGameButton";
+import { PocketPasserHero } from "./PocketPasserHero";
 import type { GameTag } from "@/lib/game-tags";
 
 interface SeoLandingPageProps {
@@ -43,9 +44,11 @@ export async function SeoLandingPage({
   return (
     <div className="min-h-screen bg-black text-white font-sans">
       <main className="max-w-6xl mx-auto px-4 py-20">
-        <header className="text-left mb-12">
+        <PocketPasserHero headingAs="p" />
+
+        <header className="text-left mb-12 mt-24 pt-16 border-t border-gray-900">
           <h1
-            className="text-4xl md:text-6xl font-bold tracking-tight mb-4"
+            className="text-3xl md:text-5xl font-bold tracking-tight mb-4"
             style={{
               background:
                 "linear-gradient(to right, rgb(96, 165, 250), rgb(147, 51, 234))",
@@ -61,12 +64,12 @@ export async function SeoLandingPage({
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <CreateGameButton />
-              <Link
-                href={`/`}
-                className="px-6 py-5 rounded-full bg-gradient-to-r from-purple-600 to-blue-600 text-white text-md font-semibold hover:from-purple-700 hover:to-blue-700 transition-colors flex items-center justify-center"
-              >
-                🔥 Play more games
-              </Link>
+            <Link
+              href={`/`}
+              className="px-6 py-5 rounded-full bg-gradient-to-r from-purple-600 to-blue-600 text-white text-md font-semibold hover:from-purple-700 hover:to-blue-700 transition-colors flex items-center justify-center"
+            >
+              🔥 Play more games
+            </Link>
           </div>
         </header>
 

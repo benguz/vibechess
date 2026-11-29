@@ -4,6 +4,7 @@ import { Game } from "@/lib/types";
 import { GameCard } from "./components/GameCard";
 import { CommunityGameCard } from "./components/CommunityGameCard";
 import { CreateGameButton } from "./components/CreateGameButton";
+import { PocketPasserHero } from "./components/PocketPasserHero";
 import { SEO_PAGES } from "@/lib/seo-pages";
 
 // Force dynamic to ensure we fetch fresh data
@@ -56,8 +57,12 @@ export default async function Home() {
   return (
     <div className="min-h-screen bg-black text-white font-sans">
       <main className="max-w-6xl mx-auto px-4 py-20 flex flex-col items-center text-center">
-        <h1
-          className="text-5xl md:text-7xl font-bold tracking-tighter mb-6"
+        <PocketPasserHero />
+
+        <div className="w-full mt-24 pt-16 border-t border-gray-900" />
+
+        <h2
+          className="text-4xl md:text-5xl font-bold tracking-tighter mb-4"
           style={{
             background:
               "linear-gradient(to right, rgb(96, 165, 250), rgb(147, 51, 234))",
@@ -67,12 +72,12 @@ export default async function Home() {
           }}
         >
           Vibe code any multiplayer game
-        </h1>
-        <p className="text-xl md:text-2xl text-gray-400 mb-12 max-w-2xl">
+        </h2>
+        <p className="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl">
           Play with your friends instantly. Build, test, and ship in seconds.
         </p>
 
-        <div className="flex flex-col items-center gap-3 mb-20">
+        <div className="flex flex-col items-center gap-3 mb-16">
           <div className="flex items-center gap-4">
             {topGame && (
               <Link
